@@ -1,0 +1,23 @@
+# Node
+node_modules/
+/frontend/node_modules/
+echo "frontend/node_modules/" >> .gitignore
+
+build/
+dist/
+
+# Python
+venv/
+/backend/venv/
+.venv/
+__pycache__/
+/backend/accounts/__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+db.sqlite3
+/backend/db.sqlite3
+# IDE
+.idea/
+.vscode/
